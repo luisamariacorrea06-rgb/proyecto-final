@@ -70,7 +70,7 @@ function registrarSolicitud() {
     }
 
     if (horas <=0) {
-        Mensaje.textContent = "Ingrese una cantidad de horas válida (entero mayor a 0).";
+        Mensaje.textContent = "Ingrese una cantidad de horas válida (mayor a 0).";
         return;
     }
 
