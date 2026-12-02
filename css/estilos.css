@@ -1,0 +1,176 @@
+body {
+    margin: 0;
+    background-color: #2f3232;
+    color: #2F3B3F;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    padding: 30px 15px;
+}
+
+h1, h2, p {
+    margin: 0;
+}
+
+
+.contenedor {
+    max-width: 760px;
+    margin: 0 auto;
+    background-color: #e7efef;
+    border: 2px solid #2F7480;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px 5px #C9D6D6;
+}
+
+h1 {
+    color: #000000;
+    text-align: center;
+    font-size: 26px;
+    padding: 20px;
+    border-bottom: 3px solid #B5546F;
+}
+
+section {
+    padding: 22px 28px;
+    border-bottom: 1px solid #2F7480;
+}
+
+h2 {
+    font-size: 18px;
+    color: #B5546F;
+    margin-bottom: 14px;
+    border-left: 4px solid #2F7480;
+    padding-left: 10px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #181919;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #2F7480;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    color: #2F3B3F;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 30px;
+    background-color: #B5546F;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.7;
+}
+
+.registro {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.registro h2,
+#mensaje {
+    grid-column: 1 / 4;
+}
+
+.registro button {
+    align-self: end;
+}
+
+#mensaje {
+    font-size: 14px;
+    color: #2F7480;
+}
+
+.consulta {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.consulta h2,
+#resultadoBusquedad,
+#listaSolicitudes {
+    grid-column: 1 / 3;
+}
+
+#buscar {
+    margin-top: 15px;
+    margin: 15px;
+    margin-left: -50px;
+}
+
+#resultadoBusquedad {
+    font-size: 14px;
+    color: #2F7480;
+}
+
+#listaSolicitudes {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+#listaSolicitudes td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #2F7480;
+}
+
+#listaSolicitudes tr:first-child td {
+    background-color: #B5546F;
+    color: #FFFFFF;
+    font-weight: bold;
+}
+
+.alta {
+    color: #B5546F;
+    font-weight: bold;
+}
+
+#listaEquipos {
+    padding: 12px;
+    border: 1px solid #2F7480;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    font-size: 14px;
+}
+
+.resumen {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    border-bottom: none;
+}
+
+.resumen h2,
+.resumen button {
+    grid-column: 1 / 3;
+}
+
+.resumen p {
+    font-size: 14px;
+    color: #2F7480;
+}
+
+.resumen span {
+    font-weight: bold;
+    color: #2F3B3F;
+}
+.resumen button {
+    justify-self: end;
+    margin-top: 10px;
+}
